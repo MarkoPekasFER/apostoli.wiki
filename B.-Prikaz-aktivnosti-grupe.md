@@ -99,7 +99,7 @@
 | Dijagram obrazaca                         |          |          |          |          |       3h   |    2h    |    6h    |
 | Sekvencijski dijagrami                    |          |          | 3h         |          |         4h |    3h    |          |
 | Opis ostalih zahtjeva                     |          |          | 30min         |          |       2h   |    2h    |          |
-| Arhitektura i dizajn sustava              |    3h    |    3h      |          |    2h    |          |    2h    |          |
+| Arhitektura i dizajn sustava              |    3h    |    3h      |          |    3h    |          |    2h    |          |
 | Baza podataka                             |    1h    |          | 3h         |    4h    |          |          |          |
 | Dijagram razreda                          |          |          |          |    3h    |          |    6h    |          |
 | Dijagram stanja                           |          |          |          |          |          |          |          |
