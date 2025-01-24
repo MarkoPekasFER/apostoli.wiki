@@ -100,14 +100,14 @@
 | Sekvencijski dijagrami                    |          |          | 3h         |          |         4h |    3h    |          |
 | Opis ostalih zahtjeva                     |          |          | 30min         |          |       2h   |    2h    |          |
 | Arhitektura i dizajn sustava              |    3h    |    3h      |          |    2h    |          |    2h    |          |
-| Baza podataka                             |    1h    |          | 3h         |    3h    |          |          |          |
+| Baza podataka                             |    1h    |          | 3h         |    4h    |          |          |          |
 | Dijagram razreda                          |          |          |          |    3h    |          |    6h    |          |
 | Dijagram stanja                           |          |          |          |          |          |          |          |
 | Korištene tehnologije i alati             |    1h    |    3h      |          |    8h    |          |    3h    |    3h    |
-| Ispitivanje i testiranje programskog rješenja          |          |          |          |    12h   |          |     7h     |          |
+| Ispitivanje i testiranje programskog rješenja          |          |          |          |    15h   |          |     7h     |          |
 | Upute za puštanje u pogon                 |    3h    |          |          |   30min  |          |          |          |
 | Dnevnik sastajanja                        |          |          |          |          |          |  30min   |          |
-| izrada aplikacije                         |    5h    |     1h     |          |   42h    |   5h       |    10h    |          |
+| izrada aplikacije                         |    5h    |     1h     |          |   60h    |   5h       |    10h    |          |
 | izrada početne stranice                   |    3h    |          |          |          |     1h     |          |          |
 | izrada baze podataka                      |          |          | 3h         |    2h    |          |          |          |
 | spajanje s bazom podataka                 |          |          |          |    1h    |          |          |          |
