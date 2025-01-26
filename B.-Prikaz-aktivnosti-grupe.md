@@ -113,6 +113,6 @@
 | izrada početne stranice                   |    3h    |          |          |          |     1h     |          |          |
 | izrada baze podataka                      |          |          | 3h         |    2h    |          |          |          |
 | spajanje s bazom podataka                 |          |          |          |    1h    |          |          |          |
-| izrada prezentacije                       |    1h    |          |          |          |          |          |          |
+| izrada prezentacije                       |    1h    |          |          |          |          |          |    8h    | 
 
 
